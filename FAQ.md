@@ -3,6 +3,13 @@
 No. It has its own package name (`com.ephyra.app`) and signing key, so both apps can be installed side by side. Logins
 and settings are not shared between them.
 
+### Is this the Ephyra for phones and tablets?
+
+No. [midasvo/ephyra](https://github.com/midasvo/ephyra) is a different Jellyfin client with the same name, a fork of
+Findroid for phones, tablets and Android TV. This Ephyra is a fork of the official Jellyfin for Android TV app, made
+only for the NVIDIA Shield TV. The two apps have different package names and install side by side; the server
+dashboard lists both as "Ephyra".
+
 ### Which server version do I need?
 
 Jellyfin server 12.0 or newer, since Ephyra 0.5.0. Older servers cannot connect.
