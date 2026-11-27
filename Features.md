@@ -39,7 +39,12 @@ see the [changelog](https://github.com/miracle091/velella/blob/velella/main/CHAN
 
 - Live player with a LIVE badge, channel number, a seek bar over the programme on air and a "Next:" line.
 - Failed or stuck live streams are retried before giving up.
-- Guide with rounded cells, a red dot and a progress bar on the programme on air; optional "Restore last channel".
+- The Live TV screen is laid out like the home: a spotlight of the programmes on air (an "On air" tag with the time left,
+  channel, Watch and Details) that moves on when a programme ends, then "TV and recordings" (guide, recordings,
+  scheduled, recorded series), favourite channels and recordings.
+- Guide with rounded cells, quarter-hour minimum cells, the programme on air in a lighter cell that fills as it goes with
+  an "On air" tag and the time left, past programmes faded, scrolling long names; it updates each minute and moves on
+  by itself at each half hour; optional "Restore last channel".
 - Live TV recordings can be deleted (when the server allows it); library media can never be deleted from the app.
 
 ## Interface
@@ -47,8 +52,10 @@ see the [changelog](https://github.com/miracle091/velella/blob/velella/main/CHAN
 - Velella design system: night blue backgrounds, one accent colour, a solid white focus, pill-shaped buttons and
   rounder cards, in the Dark, Black (OLED), Abyss, Coral and Medusa themes, with a separate accent colour setting.
 - The Atkinson Hyperlegible font, designed for reading from a distance.
-- Home: a spotlight with the newest unwatched films and series, a lighter default set of rows, cards that fill a row,
-  32dp margins, no backdrops behind the rows.
+- Home: a full-width spotlight with the newest unwatched films and series (logo or scrolling name, overview, Play,
+  Details and Favorite as icon buttons in a fixed place, dashes that fill as each title's time passes), a lighter default
+  set of rows (Libraries, Continue watching, Next episode, Latest) ending with a "See all" card, cards that fill a row,
+  32dp margins, no backdrops behind the rows; the Live TV recordings folder is not listed among the libraries.
 - Library cards show a title's backdrop, photo libraries a photo, Live TV a channel logo.
 - Details: tagline, info row with ratings, a "Next" card on series, compact cast cards, an optional compact episode
   list.

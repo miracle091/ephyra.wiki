@@ -39,6 +39,15 @@ The Shield's Dolby Vision profile 7 handling applies only when the display repor
 stream is sent as HDR10. The "Out-of-spec Dolby Vision" setting overrides this. Dolby Vision is a feature of the 2019
 Shield models only.
 
+### How do trailers play?
+
+In the app, through [Invidious](https://docs.invidious.io/), never through YouTube. The trailer button asks your own
+Invidious instance first, if you set one in Settings > Playback > Trailers, then the public instances. Public instances
+are few and often down, so a trailer may not play without your own. Nothing is fetched until you press the button. Local
+trailers play from your server as before, and come first: when an item has one, Invidious is never asked. To have them
+for the whole library, download them next to the media with a tool such as [Trailarr](https://nandyalu.github.io/trailarr/)
+(it needs Radarr or Sonarr). Trailers hosted on other sites are not shown.
+
 ### Can I delete films or episodes from the app?
 
 No. Only live TV recordings can be deleted, and only when the server allows the user to.
