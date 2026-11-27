@@ -1,7 +1,7 @@
 ## Requirements
 
 - JDK 21 and the Android SDK (Android Studio includes both).
-- Git, to clone the repository: `git clone https://github.com/miracle091/ephyra.git`.
+- Git, to clone the repository: `git clone https://github.com/miracle091/velella.git`.
 
 ## Build a debug APK
 
@@ -9,7 +9,7 @@
 ./gradlew assembleDebug
 ```
 
-The APK ends up in `app/build/outputs/apk/debug/`. Debug builds use the id `com.ephyra.app.debug`, so they install next
+The APK ends up in `app/build/outputs/apk/debug/`. Debug builds use the id `com.velella.app.debug`, so they install next
 to a release build. With a device or emulator connected, `./gradlew installDebug` installs it.
 
 ## Run the checks
@@ -31,7 +31,7 @@ Tests of one module: `./gradlew :app:testDebugUnitTest` (or `:preference:test`);
 
 ## Release builds
 
-Releases are built by the `ephyra-release.yaml` workflow when a `v*` tag is pushed. It runs the full check, signs the
+Releases are built by the `velella-release.yaml` workflow when a `v*` tag is pushed. It runs the full check, signs the
 APK with the fork's key (kept in a protected `release` environment) and publishes the APK, `version.txt`, the R8
 mapping and SHA-256 checksums to GitHub Releases. The release notes are written from `.github/release-template.md`
 with the version's section of `CHANGELOG.md` (a pre-release without its own section uses `[Unreleased]`); the

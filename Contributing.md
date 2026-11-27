@@ -1,6 +1,6 @@
 ## Reporting problems
 
-Open an issue in [this repository](https://github.com/miracle091/ephyra/issues) with the Ephyra version (Settings →
+Open an issue in [this repository](https://github.com/miracle091/velella/issues) with the Velella version (Settings →
 About), the Shield model, the server version and what you did. For playback problems, the play method shown in the
 player's top panel and the media info of the file help a lot.
 
@@ -13,14 +13,14 @@ player's top panel and the media info of the file help a lot.
   one appears. New dependencies must be compatible with the GPL-2.0.
 - Detect hardware features at runtime (`MediaCodecList`); hardcode only known device quirks.
 - Prefer server transcoding over software decoding on the device.
-- Add user-visible texts to `strings_ephyra.xml` in English and Italian; never edit `strings.xml`.
+- Add user-visible texts to `strings_velella.xml` in English and Italian; never edit `strings.xml`.
 - Add a kotest test for logic changes.
 - Run the full check before committing: `./gradlew assembleDebug detekt lint test`. Fix the code; do not loosen
   `config/detekt.yaml` or `config/android-lint.xml`.
 
 ## Commits
 
-- Prefix every commit with `ephyra:` and write the title in the imperative: `ephyra: Fix the guide background after
+- Prefix every commit with `velella:` and write the title in the imperative: `velella: Fix the guide background after
   the player`. The prefix keeps the fork's commits apart from upstream history.
 - Keep one change per commit.
 - Add the change to the `[Unreleased]` section of `CHANGELOG.md` in the same commit, under Added, Changed, Deprecated,
@@ -36,5 +36,5 @@ Existing tags are never moved or rewritten.
 
 ## License
 
-Ephyra's own changes are licensed under the GPL-2.0 or, at your option, any later version. By contributing you agree
+Velella's own changes are licensed under the GPL-2.0 or, at your option, any later version. By contributing you agree
 to license your changes under the same terms.

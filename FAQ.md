@@ -1,18 +1,18 @@
-### Does Ephyra replace the official Jellyfin app?
+### Does Velella replace the official Jellyfin app?
 
-No. It has its own package name (`com.ephyra.app`) and signing key, so both apps can be installed side by side. Logins
+No. It has its own package name (`com.velella.app`) and signing key, so both apps can be installed side by side. Logins
 and settings are not shared between them.
 
-### Is this the Ephyra for phones and tablets?
+### Wasn't this app called Ephyra?
 
-No. [midasvo/ephyra](https://github.com/midasvo/ephyra) is a different Jellyfin client with the same name, a fork of
-Findroid for phones, tablets and Android TV. This app is a fork of the official Jellyfin for Android TV app, made only
-for the NVIDIA Shield TV, and is being renamed to **Velella** so the two are no longer confused. The two apps have
-different package names and install side by side.
+Yes, up to version 0.5.0. It was renamed to Velella so it is not confused with
+[midasvo/ephyra](https://github.com/midasvo/ephyra), a different Jellyfin client for phones, tablets and Android TV
+(a fork of Findroid). The rename came with a new package name, `com.velella.app`, so Velella installs as a new app
+next to Ephyra: sign in again, set it up, then uninstall Ephyra.
 
 ### Which server version do I need?
 
-Jellyfin server 12.0 or newer, since Ephyra 0.5.0. Older servers cannot connect.
+Jellyfin server 12.0 or newer, since Velella 0.5.0. Older servers cannot connect.
 
 ### Does it work on devices other than the Shield TV?
 
@@ -21,11 +21,11 @@ It may run on other ARM Android TV devices with Android 11 or later, but they ar
 
 ### Does it need Google Play Services?
 
-No. Ephyra contains no Google services, so it works on GMS-free AOSP and LineageOS builds too.
+No. Velella contains no Google services, so it works on GMS-free AOSP and LineageOS builds too.
 
 ### Why is it not on Google Play or F-Droid?
 
-Ephyra is distributed only through GitHub Releases. Install it by sideloading and update it from Settings → About or
+Velella is distributed only through GitHub Releases. Install it by sideloading and update it from Settings → About or
 with Obtainium; see [Installation](Installation).
 
 ### Why does an AV1 video get transcoded?
@@ -45,10 +45,10 @@ No. Only live TV recordings can be deleted, and only when the server allows the 
 
 ### Where do I report a bug?
 
-In [this repository's issues](https://github.com/miracle091/ephyra/issues). The Jellyfin project does not support this
-fork, so please do not report Ephyra problems there.
+In [this repository's issues](https://github.com/miracle091/velella/issues). The Jellyfin project does not support this
+fork, so please do not report Velella problems there.
 
 ### How do I improve a translation?
 
-The interface's translations come from the official app. Ephyra's own texts exist in English and Italian; other
+The interface's translations come from the official app. Velella's own texts exist in English and Italian; other
 languages show them in English.

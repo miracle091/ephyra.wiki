@@ -1,10 +1,10 @@
-Ephyra keeps the standard layout of an Android Gradle project, inherited from Jellyfin for Android TV. The code
-namespace stays `org.jellyfin.androidtv`; the application id is `com.ephyra.app`.
+Velella keeps the standard layout of an Android Gradle project, inherited from Jellyfin for Android TV. The code
+namespace stays `org.jellyfin.androidtv`; the application id is `com.velella.app`.
 
 ## Root
 
 ```text
-ephyra/
+velella/
 ├── app/                      the TV app
 ├── design/                   design tokens and shared Compose components
 ├── playback/
@@ -54,13 +54,13 @@ ephyra/
 - **Kotlin and Java files:** PascalCase, named after their main declaration (`TrackPreselection.kt`); files of
   top-level functions use camelCase (`deviceProfile.kt`), as upstream does. Java logic added by the fork goes in a
   `*Helper.kt` companion of the Java file.
-- **Resources:** snake_case. The fork's own resources carry an `ephyra_` prefix (`ic_ephyra_lock.xml`,
-  `dimens_ephyra_osd.xml`, `ephyra_card_progress`), so they stand apart from upstream's.
+- **Resources:** snake_case. The fork's own resources carry an `velella_` prefix (`ic_velella_lock.xml`,
+  `dimens_velella_osd.xml`, `velella_card_progress`), so they stand apart from upstream's.
 - **Leanback overrides:** files named exactly like a Leanback resource (`lb_*`) replace the library's version; they look
   unused to Android lint but are not.
-- **Strings:** upstream's `values*/strings.xml` stay as they are; Ephyra's strings live in
-  `values/strings_ephyra.xml` (English) and `values-it/strings_ephyra.xml` (Italian), with the same keys in the same
+- **Strings:** upstream's `values*/strings.xml` stay as they are; Velella's strings live in
+  `values/strings_velella.xml` (English) and `values-it/strings_velella.xml` (Italian), with the same keys in the same
   order.
 - **Tests:** `<Subject>Test.kt` with kotest `FunSpec`, in the package of the code they test.
-- **Workflows:** `app-*.yaml` for checks on every push, `ephyra-release.yaml` for releases.
+- **Workflows:** `app-*.yaml` for checks on every push, `velella-release.yaml` for releases.
 - **Formatting:** `.editorconfig`: tabs, lines up to 140 characters, no wildcard imports.

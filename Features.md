@@ -1,5 +1,5 @@
-What Ephyra changes compared with the official Jellyfin for Android TV app. For the version that brought each change,
-see the [changelog](https://github.com/miracle091/ephyra/blob/ephyra/main/CHANGELOG.md).
+What Velella changes compared with the official Jellyfin for Android TV app. For the version that brought each change,
+see the [changelog](https://github.com/miracle091/velella/blob/velella/main/CHANGELOG.md).
 
 ## No Google services
 
@@ -44,7 +44,7 @@ see the [changelog](https://github.com/miracle091/ephyra/blob/ephyra/main/CHANGE
 
 ## Interface
 
-- Ephyra design system: night blue backgrounds, one accent colour, a solid white focus, pill-shaped buttons and
+- Velella design system: night blue backgrounds, one accent colour, a solid white focus, pill-shaped buttons and
   rounder cards, in the Dark, Black (OLED), Abyss, Coral and Medusa themes, with a separate accent colour setting.
 - The Atkinson Hyperlegible font, designed for reading from a distance.
 - Home: a spotlight with the newest unwatched films and series, a lighter default set of rows, cards that fill a row,
@@ -64,7 +64,7 @@ see the [changelog](https://github.com/miracle091/ephyra/blob/ephyra/main/CHANGE
 
 ## Identity
 
-- The app is called Ephyra, with its own logo, and installs next to the official app (`com.ephyra.app`).
-- The server sees the client as Ephyra; per-library view settings are saved under the client id `ephyra`.
+- The app is called Velella, with its own logo, and installs next to the official app (`com.velella.app`).
+- The server sees the client as Velella; per-library view settings are saved under the client id `velella`.
 - About → Licenses lists every bundled library, including native ones (FFmpeg, libass and its dependencies).
-- The interface keeps every language of the official app; Ephyra's own texts are in English and Italian.
+- The interface keeps every language of the official app; Velella's own texts are in English and Italian.

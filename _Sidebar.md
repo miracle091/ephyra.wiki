@@ -1,6 +1,6 @@
 **[Home](Home)**
 
-**Using Ephyra**
+**Using Velella**
 - [Installation](Installation)
 - [Features](Features)
 - [FAQ](FAQ)
@@ -12,6 +12,6 @@
 - [Upstream](Upstream)
 
 **Links**
-- [Changelog](https://github.com/miracle091/ephyra/blob/ephyra/main/CHANGELOG.md)
-- [Releases](https://github.com/miracle091/ephyra/releases)
-- [Issues](https://github.com/miracle091/ephyra/issues)
+- [Changelog](https://github.com/miracle091/velella/blob/velella/main/CHANGELOG.md)
+- [Releases](https://github.com/miracle091/velella/releases)
+- [Issues](https://github.com/miracle091/velella/issues)
